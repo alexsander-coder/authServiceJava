@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@172.30.1.154:1521:dbteste
+    username: VALESHOP
+    password: VALESHOP
+    driver-class-name: oracle.jdbc.OracleDriver
+
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.OracleDialect
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+jwt:
+  secret: CtNdXyMDH/tSDy1fv2HEgNJVIoCVaTGKTeC6VlppDW8=
